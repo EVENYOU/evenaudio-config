@@ -1,5 +1,8 @@
 {
   "beta_active": true,
+  "min_version_code": 11,
+  "latest_version_name": "0.1.8",
+  "update_url": "https://play.google.com/store/apps/details?id=com.EvenyouStudio.EvenAudio",
   "title_ru": "Бета-тест закончился",
   "title_en": "Beta Test Has Ended",
   "message_ru": "Бета-тест закончился, благодарим вас за тестирование EvenAudio! Скоро состоится официальный релиз! Если желаете продолжить использование приложения, экспортируйте песни через .zip!",
