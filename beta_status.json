@@ -11,4 +11,6 @@
   "policy_title_en": "Privacy Policy Updated",
   "policy_message_ru": "Мы обновили Политику конфиденциальности и Условия использования EvenAudio. Ознакомьтесь с актуальной версией на нашем сайте.",
   "policy_message_en": "We have updated the EvenAudio Privacy Policy and Terms of Use. Please review the latest version on our website."
+  "message_ru": "Бета-тест закончился, благодарим вас за тестирование EvenAudio! Скоро состоится официальный релиз! Если желаете продолжить использование приложения, экспортируйте песни через .zip!",
+  "message_en": "The beta test has ended, thank you for testing EvenAudio! The official release is coming soon! If you wish to continue using the app, please export your tracks via .zip!"
 }
