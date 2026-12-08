@@ -1,16 +1,16 @@
 {
   "beta_active": true,
-  "min_version_code": 13,
-  "latest_version_name": "0.1.10",
+  "min_version_code": 14,
+  "latest_version_name": "0.1.11",
   "update_url": "https://play.google.com/store/apps/details?id=com.EvenyouStudio.EvenAudio",
   "policy_version": 1,
   "policy_url": "https://evenyou.github.io/EvenAudioPrivacyPolicy.html",
   "terms_url": "https://evenyou.github.io/EvenAudioTermsOfUse.html",
   "policy_effective_date": "10.12.2026",
-  "policy_title_ru": "Политика конфиденциальности обновлена",
-  "policy_title_en": "Privacy Policy Updated",
-  "policy_message_ru": "Мы обновили Политику конфиденциальности и Условия использования EvenAudio. Ознакомьтесь с актуальной версией на нашем сайте.",
-  "policy_message_en": "We have updated the EvenAudio Privacy Policy and Terms of Use. Please review the latest version on our website."
+  "policy_title_ru": "Политика и Условия использования",
+  "policy_title_en": "Privacy Policy & Terms of Use",
+  "policy_message_ru": "Мы обновили Политику конфиденциальности и добавили Условия использования EvenAudio. Ознакомьтесь с документами и подтвердите согласие, чтобы продолжить.",
+  "policy_message_en": "We updated our Privacy Policy and added Terms of Use for EvenAudio. Please review the documents and confirm your agreement to continue.",
   "message_ru": "Бета-тест закончился, благодарим вас за тестирование EvenAudio! Скоро состоится официальный релиз! Если желаете продолжить использование приложения, экспортируйте песни через .zip!",
   "message_en": "The beta test has ended, thank you for testing EvenAudio! The official release is coming soon! If you wish to continue using the app, please export your tracks via .zip!"
 }
