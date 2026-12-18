@@ -1,7 +1,7 @@
 {
   "beta_active": false,
   "min_version_code": 19,
-  "latest_version_name": "0.1.0",
+  "latest_version_name": "1.0.0",
   "update_url": "https://play.google.com/store/apps/details?id=com.EvenyouStudio.EvenAudio",
   "policy_version": 1,
   "policy_url": "https://evenyou.github.io/EvenAudioPrivacyPolicy.html",
@@ -12,5 +12,10 @@
   "policy_message_ru": "Мы обновили Политику конфиденциальности и добавили Условия использования EvenAudio. Ознакомьтесь с документами и подтвердите согласие, чтобы продолжить.",
   "policy_message_en": "We updated our Privacy Policy and added Terms of Use for EvenAudio. Please review the documents and confirm your agreement to continue.",
   "message_ru": "Бета-тест закончился, благодарим вас за тестирование EvenAudio! Скоро состоится официальный релиз! Если желаете продолжить использование приложения, экспортируйте песни через .zip!",
-  "message_en": "The beta test has ended, thank you for testing EvenAudio! The official release is coming soon! If you wish to continue using the app, please export your tracks via .zip!"
+  "message_en": "The beta test has ended, thank you for testing EvenAudio! The official release is coming soon! If you wish to continue using the app, please export your tracks via .zip!",
+  "ads_enabled": true,
+  "ads_banner_enabled": true,
+  "ads_interstitial_enabled": true,
+  "ads_interstitial_tracks": 6,
+  "ads_interstitial_cooldown_sec": 120
 }
